@@ -51,3 +51,5 @@ uvicorn>=0.30.6
 
 # For React Integration
 python-multipart>=0.0.9
+
+streamlit
