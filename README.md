@@ -14,8 +14,4 @@ An AI research assistant built with **Python, LangChain, Google Gemini, Tavily S
 - **Search & Scraping:** Tavily Search API, BeautifulSoup4, Requests
 - **Frontend & Deployment:** Streamlit, Streamlit Community Cloud
 
-## Run Locally
-```bash
-git clone [https://github.com/hiteshi2202/multi-agent-research-system.git](https://github.com/hiteshi2202/multi-agent-research-system.git)
-cd multi-agent-research-system
-pip install -r requirements.txt
+
